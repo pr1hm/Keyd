@@ -1,0 +1,6 @@
+V1 source: firmware/v1/keyboards/keyd; compiled V1 UF2: firmware/binaries/keyd-v1-default.uf2 (existing successful local build).
+V2 source: firmware/v2/keyboards/keyd; Fn-lock and macro additions, not successfully compiled in assistant sandbox. Before flashing, back up QMK source and copy the V2 keyd folder into qmk_firmware/keyboards/keyd. In QMK MSYS run:
+qmk compile -kb keyd -km default
+Copy freshly compiled keyd_default.uf2 to firmware/binaries/keyd-v2-default.uf2; label version. Never rename old V1 as V2.
+To flash, hold physical BOOT while connecting RP2040-Zero, copy UF2 to RPI-RP2 volume. Test all 83 keys, bootmagic, Fn, brightness and mic shortcut. Brightness depends on host support; mic shortcut is Windows Win+Alt+K dependent. Do not flash until board wiring tested.
+Matrix: 6 rows GP14, GP15, GP26–GP29; 14 columns GP0–GP13; COL2ROW.

@@ -1,0 +1,22 @@
+KEYD RELEASE REVIEW - 2026-12-22
+Status: staging copy for review; not yet cleared for publication or fabrication.
+Firmware: V2 built successfully in QMK MSYS with temporary target keyd_v2_build; exit 0. No flash or hardware test.
+UF2: firmware/binaries/keyd-v2-default.uf2, 56320 bytes. Final and staging hashes match the build output.
+SHA-256: c7c7a5923f77ddeae389ec0785b82722a350b65d81fcf1e5bc7dafacedb57180
+QMK HEAD: 8994cbebf5784968a835ca128e154bf2ea82a5c5; tracked changes absent when checked, untracked excluded.
+PCB: project-context DRC had 0 violations/unconnected, but 15 parity warnings and 5 ignored check types.
+Review 7 duplicate and 8 extra REF** footprints in pcb/validation/DRC-parity-review.rpt; sampled entries match NPTH mounting holes.
+Gerbers: outline, copper, masks, silk and separate drills loaded for a visual sanity check; not manufacturing signoff.
+Mechanical: physical case, plate, switch/stabilizer and USB extension fit remain untested. Print the USB test piece first.
+Preview dependencies: RP2040_Zero.stp is not bundled; PCB 3D also references external libraries.
+Licensing: no root license found. Resolve QMK source/notice duties and exact library and embedded STEP model provenance before release.
+Current marbastlib is CERN-OHL-P-2.0; ScottoKeebs keyboard terms include CC BY-NC-SA. Applicability to these assets is unverified.
+Privacy: limited text scan found no common secret patterns or user-home paths; binaries and archives were not exhaustively scanned.
+The search covered unignored text and C:/Users/ or C:\Users\ patterns, not every path or secret format.
+Staging omits vendor screenshots with location details; PRICE-EVIDENCE screenshot references are local-only. Originals remain in Final.
+BOM: PCB price is a calculator estimate, not a firm quote; case and plate quotes, availability and part compatibility remain pending.
+No root README was found. Add project documentation after checking applicable submission rules.
+Existing ERC report: 0 errors/warnings with four check types ignored; not rerun here. Gerber ZIP has no paste layers; confirm if assembly/stencil is required.
+Build reproducibility: QMK tracked files were clean when checked; untracked files and submodule state were not exhaustively assessed. Rebuild and test on hardware before deployment.
+Sources reviewed: https://github.com/ebastler/marbastlib, https://github.com/joe-scotto/scottokeebs/blob/main/LICENSE.md, https://github.com/qmk/qmk_firmware
+Expanded searchable-text scan with ignore rules disabled found only this report's examples for drive/home paths and secret patterns. Explorer found no .lck, .prl, .tmp or .bak matches in staging.

@@ -1,0 +1,70 @@
+** Drc report for Keyd.kicad_pcb **
+** Created on 2026-12-23T00:48:24 **
+** Report includes: Errors, Warnings **
+
+** Found 0 DRC violations **
+
+** Found 0 unconnected pads **
+
+** Found 15 Footprint errors **
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(347.5000 mm, 63.0000 mm): Footprint REF**
+    @(103.5000 mm, 160.0000 mm): Footprint REF**
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(347.5000 mm, 118.0000 mm): Footprint REF**
+    @(103.5000 mm, 160.0000 mm): Footprint REF**
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(277.0000 mm, 159.5000 mm): Footprint REF**
+    @(103.5000 mm, 160.0000 mm): Footprint REF**
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(277.0000 mm, 24.5000 mm): Footprint REF**
+    @(103.5000 mm, 160.0000 mm): Footprint REF**
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(103.5000 mm, 24.5000 mm): Footprint REF**
+    @(103.5000 mm, 160.0000 mm): Footprint REF**
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(24.6259 mm, 117.6218 mm): Footprint REF**
+    @(103.5000 mm, 160.0000 mm): Footprint REF**
+[duplicate_footprints]: Duplicate footprints
+    Local override; warning
+    @(24.6259 mm, 62.6218 mm): Footprint REF**
+    @(103.5000 mm, 160.0000 mm): Footprint REF**
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(103.5000 mm, 160.0000 mm): Footprint REF**
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(347.5000 mm, 63.0000 mm): Footprint REF**
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(347.5000 mm, 118.0000 mm): Footprint REF**
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(277.0000 mm, 159.5000 mm): Footprint REF**
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(277.0000 mm, 24.5000 mm): Footprint REF**
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(103.5000 mm, 24.5000 mm): Footprint REF**
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(24.6259 mm, 117.6218 mm): Footprint REF**
+[extra_footprint]: Extra footprint
+    Local override; warning
+    @(24.6259 mm, 62.6218 mm): Footprint REF**
+
+** Ignored checks **
+    - Footprint has no courtyard defined
+    - Track endpoint not centered on via
+    - Tuning profile track geometries
+    - Footprint doesn't match symbol's footprint filters
+    - Footprint component type doesn't match footprint pads
+
+** End of Report **

@@ -1,0 +1,7 @@
+# Keyd
+
+Custom 83-key RP2040-Zero keyboard, 6 x 14 diode matrix. Local prototype.
+
+Bootloader: hold BOOT while connecting USB, or Fn+Esc after flashing.
+
+Build: `qmk compile -kb keyd -km default`

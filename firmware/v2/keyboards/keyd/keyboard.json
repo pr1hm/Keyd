@@ -1,0 +1,815 @@
+{
+  "manufacturer": "Pratham Solanki",
+  "keyboard_name": "Keyd",
+  "maintainer": "local",
+  "processor": "RP2040",
+  "bootloader": "rp2040",
+  "board": "GENERIC_RP_RP2040",
+  "usb": {
+    "vid": "0xFEED",
+    "pid": "0x4B44",
+    "device_version": "1.0.0"
+  },
+  "diode_direction": "COL2ROW",
+  "features": {
+    "bootmagic": true,
+    "extrakey": true,
+    "nkro": true
+  },
+  "bootmagic": {
+    "matrix": [
+      0,
+      0
+    ]
+  },
+  "matrix_pins": {
+    "cols": [
+      "GP0",
+      "GP1",
+      "GP2",
+      "GP3",
+      "GP4",
+      "GP5",
+      "GP6",
+      "GP7",
+      "GP8",
+      "GP9",
+      "GP10",
+      "GP11",
+      "GP12",
+      "GP13"
+    ],
+    "rows": [
+      "GP14",
+      "GP15",
+      "GP26",
+      "GP27",
+      "GP28",
+      "GP29"
+    ]
+  },
+  "layouts": {
+    "LAYOUT": {
+      "layout": [
+        {
+          "label": "MX1 KC_ESC",
+          "matrix": [
+            0,
+            0
+          ],
+          "x": 0.0,
+          "y": 0.0
+        },
+        {
+          "label": "MX2 KC_F1",
+          "matrix": [
+            0,
+            1
+          ],
+          "x": 1.25,
+          "y": 0.0
+        },
+        {
+          "label": "MX3 KC_F2",
+          "matrix": [
+            0,
+            2
+          ],
+          "x": 2.25,
+          "y": 0.0
+        },
+        {
+          "label": "MX4 KC_F3",
+          "matrix": [
+            0,
+            3
+          ],
+          "x": 3.25,
+          "y": 0.0
+        },
+        {
+          "label": "MX5 KC_F4",
+          "matrix": [
+            0,
+            4
+          ],
+          "x": 4.25,
+          "y": 0.0
+        },
+        {
+          "label": "MX6 KC_F5",
+          "matrix": [
+            0,
+            5
+          ],
+          "x": 5.5,
+          "y": 0.0
+        },
+        {
+          "label": "MX7 KC_F6",
+          "matrix": [
+            0,
+            6
+          ],
+          "x": 6.5,
+          "y": 0.0
+        },
+        {
+          "label": "MX8 KC_F7",
+          "matrix": [
+            5,
+            6
+          ],
+          "x": 7.5,
+          "y": 0.0
+        },
+        {
+          "label": "MX9 KC_F8",
+          "matrix": [
+            0,
+            7
+          ],
+          "x": 8.5,
+          "y": 0.0
+        },
+        {
+          "label": "MX10 KC_F9",
+          "matrix": [
+            0,
+            8
+          ],
+          "x": 9.75,
+          "y": 0.0
+        },
+        {
+          "label": "MX11 KC_F10",
+          "matrix": [
+            0,
+            9
+          ],
+          "x": 10.75,
+          "y": 0.0
+        },
+        {
+          "label": "MX12 KC_F11",
+          "matrix": [
+            0,
+            10
+          ],
+          "x": 11.75,
+          "y": 0.0
+        },
+        {
+          "label": "MX13 KC_F12",
+          "matrix": [
+            0,
+            11
+          ],
+          "x": 12.75,
+          "y": 0.0
+        },
+        {
+          "label": "MX14 KC_PSCR",
+          "matrix": [
+            0,
+            12
+          ],
+          "x": 14.0,
+          "y": 0.0
+        },
+        {
+          "label": "MX15 KC_DEL",
+          "matrix": [
+            0,
+            13
+          ],
+          "x": 15.5,
+          "y": 0.0
+        },
+        {
+          "label": "MX16 KC_GRV",
+          "matrix": [
+            1,
+            0
+          ],
+          "x": 0.0,
+          "y": 1.25
+        },
+        {
+          "label": "MX17 KC_1",
+          "matrix": [
+            1,
+            1
+          ],
+          "x": 1.0,
+          "y": 1.25
+        },
+        {
+          "label": "MX18 KC_2",
+          "matrix": [
+            1,
+            2
+          ],
+          "x": 2.0,
+          "y": 1.25
+        },
+        {
+          "label": "MX19 KC_3",
+          "matrix": [
+            5,
+            3
+          ],
+          "x": 3.0,
+          "y": 1.25
+        },
+        {
+          "label": "MX20 KC_4",
+          "matrix": [
+            1,
+            3
+          ],
+          "x": 4.0,
+          "y": 1.25
+        },
+        {
+          "label": "MX21 KC_5",
+          "matrix": [
+            1,
+            4
+          ],
+          "x": 5.0,
+          "y": 1.25
+        },
+        {
+          "label": "MX22 KC_6",
+          "matrix": [
+            1,
+            5
+          ],
+          "x": 6.0,
+          "y": 1.25
+        },
+        {
+          "label": "MX23 KC_7",
+          "matrix": [
+            1,
+            6
+          ],
+          "x": 7.0,
+          "y": 1.25
+        },
+        {
+          "label": "MX24 KC_8",
+          "matrix": [
+            1,
+            7
+          ],
+          "x": 8.0,
+          "y": 1.25
+        },
+        {
+          "label": "MX25 KC_9",
+          "matrix": [
+            1,
+            8
+          ],
+          "x": 9.0,
+          "y": 1.25
+        },
+        {
+          "label": "MX26 KC_0",
+          "matrix": [
+            1,
+            9
+          ],
+          "x": 10.0,
+          "y": 1.25
+        },
+        {
+          "label": "MX27 KC_MINS",
+          "matrix": [
+            1,
+            10
+          ],
+          "x": 11.0,
+          "y": 1.25
+        },
+        {
+          "label": "MX28 KC_EQL",
+          "matrix": [
+            1,
+            11
+          ],
+          "x": 12.0,
+          "y": 1.25
+        },
+        {
+          "label": "MX29 KC_BSPC",
+          "matrix": [
+            1,
+            12
+          ],
+          "x": 13.0,
+          "y": 1.25,
+          "w": 2
+        },
+        {
+          "label": "MX30 KC_HOME",
+          "matrix": [
+            1,
+            13
+          ],
+          "x": 15.5,
+          "y": 1.25
+        },
+        {
+          "label": "MX31 KC_TAB",
+          "matrix": [
+            2,
+            0
+          ],
+          "x": -0.0,
+          "y": 2.25,
+          "w": 1.5
+        },
+        {
+          "label": "MX32 KC_Q",
+          "matrix": [
+            2,
+            1
+          ],
+          "x": 1.5,
+          "y": 2.25
+        },
+        {
+          "label": "MX33 KC_W",
+          "matrix": [
+            2,
+            2
+          ],
+          "x": 2.5,
+          "y": 2.25
+        },
+        {
+          "label": "MX34 KC_E",
+          "matrix": [
+            2,
+            3
+          ],
+          "x": 3.5,
+          "y": 2.25
+        },
+        {
+          "label": "MX35 KC_R",
+          "matrix": [
+            2,
+            4
+          ],
+          "x": 4.5,
+          "y": 2.25
+        },
+        {
+          "label": "MX36 KC_T",
+          "matrix": [
+            2,
+            5
+          ],
+          "x": 5.5,
+          "y": 2.25
+        },
+        {
+          "label": "MX37 KC_Y",
+          "matrix": [
+            2,
+            6
+          ],
+          "x": 6.5,
+          "y": 2.25
+        },
+        {
+          "label": "MX38 KC_U",
+          "matrix": [
+            2,
+            7
+          ],
+          "x": 7.5,
+          "y": 2.25
+        },
+        {
+          "label": "MX39 KC_I",
+          "matrix": [
+            5,
+            7
+          ],
+          "x": 8.5,
+          "y": 2.25
+        },
+        {
+          "label": "MX40 KC_O",
+          "matrix": [
+            2,
+            8
+          ],
+          "x": 9.5,
+          "y": 2.25
+        },
+        {
+          "label": "MX41 KC_P",
+          "matrix": [
+            2,
+            9
+          ],
+          "x": 10.5,
+          "y": 2.25
+        },
+        {
+          "label": "MX42 KC_LBRC",
+          "matrix": [
+            2,
+            10
+          ],
+          "x": 11.5,
+          "y": 2.25
+        },
+        {
+          "label": "MX43 KC_RBRC",
+          "matrix": [
+            2,
+            11
+          ],
+          "x": 12.5,
+          "y": 2.25
+        },
+        {
+          "label": "MX44 KC_BSLS",
+          "matrix": [
+            2,
+            12
+          ],
+          "x": 13.5,
+          "y": 2.25,
+          "w": 1.5
+        },
+        {
+          "label": "MX45 KC_PGUP",
+          "matrix": [
+            2,
+            13
+          ],
+          "x": 15.5,
+          "y": 2.25
+        },
+        {
+          "label": "MX46 KC_CAPS",
+          "matrix": [
+            3,
+            0
+          ],
+          "x": -0.0,
+          "y": 3.25,
+          "w": 1.75
+        },
+        {
+          "label": "MX47 KC_A",
+          "matrix": [
+            3,
+            1
+          ],
+          "x": 1.75,
+          "y": 3.25
+        },
+        {
+          "label": "MX48 KC_S",
+          "matrix": [
+            3,
+            2
+          ],
+          "x": 2.75,
+          "y": 3.25
+        },
+        {
+          "label": "MX49 KC_D",
+          "matrix": [
+            3,
+            3
+          ],
+          "x": 3.75,
+          "y": 3.25
+        },
+        {
+          "label": "MX50 KC_F",
+          "matrix": [
+            3,
+            4
+          ],
+          "x": 4.75,
+          "y": 3.25
+        },
+        {
+          "label": "MX51 KC_G",
+          "matrix": [
+            3,
+            5
+          ],
+          "x": 5.75,
+          "y": 3.25
+        },
+        {
+          "label": "MX52 KC_H",
+          "matrix": [
+            3,
+            6
+          ],
+          "x": 6.75,
+          "y": 3.25
+        },
+        {
+          "label": "MX53 KC_J",
+          "matrix": [
+            3,
+            7
+          ],
+          "x": 7.75,
+          "y": 3.25
+        },
+        {
+          "label": "MX54 KC_K",
+          "matrix": [
+            3,
+            8
+          ],
+          "x": 8.75,
+          "y": 3.25
+        },
+        {
+          "label": "MX55 KC_L",
+          "matrix": [
+            3,
+            9
+          ],
+          "x": 9.75,
+          "y": 3.25
+        },
+        {
+          "label": "MX56 KC_SCLN",
+          "matrix": [
+            3,
+            10
+          ],
+          "x": 10.75,
+          "y": 3.25
+        },
+        {
+          "label": "MX57 KC_QUOT",
+          "matrix": [
+            3,
+            11
+          ],
+          "x": 11.75,
+          "y": 3.25
+        },
+        {
+          "label": "MX58 KC_ENT",
+          "matrix": [
+            3,
+            12
+          ],
+          "x": 12.75,
+          "y": 3.25,
+          "w": 2.25
+        },
+        {
+          "label": "MX59 KC_PGDN",
+          "matrix": [
+            3,
+            13
+          ],
+          "x": 15.5,
+          "y": 3.25
+        },
+        {
+          "label": "MX60 KC_LSFT",
+          "matrix": [
+            4,
+            0
+          ],
+          "x": 0.0,
+          "y": 4.25,
+          "w": 2.25
+        },
+        {
+          "label": "MX61 KC_Z",
+          "matrix": [
+            4,
+            1
+          ],
+          "x": 2.25,
+          "y": 4.25
+        },
+        {
+          "label": "MX62 KC_X",
+          "matrix": [
+            4,
+            2
+          ],
+          "x": 3.25,
+          "y": 4.25
+        },
+        {
+          "label": "MX63 KC_C",
+          "matrix": [
+            4,
+            3
+          ],
+          "x": 4.25,
+          "y": 4.25
+        },
+        {
+          "label": "MX64 KC_V",
+          "matrix": [
+            4,
+            4
+          ],
+          "x": 5.25,
+          "y": 4.25
+        },
+        {
+          "label": "MX65 KC_B",
+          "matrix": [
+            4,
+            5
+          ],
+          "x": 6.25,
+          "y": 4.25
+        },
+        {
+          "label": "MX66 KC_N",
+          "matrix": [
+            4,
+            6
+          ],
+          "x": 7.25,
+          "y": 4.25
+        },
+        {
+          "label": "MX67 KC_M",
+          "matrix": [
+            4,
+            7
+          ],
+          "x": 8.25,
+          "y": 4.25
+        },
+        {
+          "label": "MX68 KC_COMM",
+          "matrix": [
+            4,
+            8
+          ],
+          "x": 9.25,
+          "y": 4.25
+        },
+        {
+          "label": "MX69 KC_DOT",
+          "matrix": [
+            4,
+            9
+          ],
+          "x": 10.25,
+          "y": 4.25
+        },
+        {
+          "label": "MX70 KC_SLSH",
+          "matrix": [
+            4,
+            10
+          ],
+          "x": 11.25,
+          "y": 4.25
+        },
+        {
+          "label": "MX71 KC_RSFT",
+          "matrix": [
+            4,
+            11
+          ],
+          "x": 12.25,
+          "y": 4.25,
+          "w": 1.75
+        },
+        {
+          "label": "MX72 KC_UP",
+          "matrix": [
+            4,
+            13
+          ],
+          "x": 14.25,
+          "y": 4.5
+        },
+        {
+          "label": "MX73 KC_END",
+          "matrix": [
+            4,
+            12
+          ],
+          "x": 15.5,
+          "y": 4.25
+        },
+        {
+          "label": "MX74 KC_LCTL",
+          "matrix": [
+            5,
+            0
+          ],
+          "x": 0.0,
+          "y": 5.25,
+          "w": 1.25
+        },
+        {
+          "label": "MX75 KC_LGUI",
+          "matrix": [
+            5,
+            1
+          ],
+          "x": 1.25,
+          "y": 5.25,
+          "w": 1.25
+        },
+        {
+          "label": "MX76 KC_LALT",
+          "matrix": [
+            5,
+            2
+          ],
+          "x": 2.5,
+          "y": 5.25,
+          "w": 1.25
+        },
+        {
+          "label": "MX77 KC_SPC",
+          "matrix": [
+            5,
+            5
+          ],
+          "x": 3.75,
+          "y": 5.25,
+          "w": 6.25
+        },
+        {
+          "label": "MX78 KC_RALT",
+          "matrix": [
+            5,
+            8
+          ],
+          "x": 10.0,
+          "y": 5.25
+        },
+        {
+          "label": "MX79 MO(1)",
+          "matrix": [
+            5,
+            9
+          ],
+          "x": 11.0,
+          "y": 5.25
+        },
+        {
+          "label": "MX80 KC_RCTL",
+          "matrix": [
+            5,
+            10
+          ],
+          "x": 12.0,
+          "y": 5.25
+        },
+        {
+          "label": "MX81 KC_LEFT",
+          "matrix": [
+            5,
+            11
+          ],
+          "x": 13.25,
+          "y": 5.5
+        },
+        {
+          "label": "MX82 KC_DOWN",
+          "matrix": [
+            5,
+            12
+          ],
+          "x": 14.25,
+          "y": 5.5
+        },
+        {
+          "label": "MX83 KC_RGHT",
+          "matrix": [
+            5,
+            13
+          ],
+          "x": 15.25,
+          "y": 5.5
+        }
+      ]
+    }
+  }
+}

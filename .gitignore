@@ -1,0 +1,15 @@
+# Local-only files
+*.kicad_prl
+*.lck
+*.bak
+*.tmp
+*.log
+.history/
+*-backups/
+__pycache__/
+.DS_Store
+Thumbs.db
+# Private shopping/quote screenshots, keep only redacted evidence public
+bom/screenshots/*.png
+bom/screenshots/*.jpg
+bom/screenshots/*.pdf
