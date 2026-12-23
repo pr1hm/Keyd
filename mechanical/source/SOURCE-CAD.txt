@@ -1,0 +1,10 @@
+CAD SOURCE AND VALIDATION
+
+The editable procedural CAD source for the case, bosses, spacers and USB coupon is build_keyd.py (Python + Open CASCADE). It uses the checked-in PCB STEP and corrected switch plate STEP as reference geometry. Original plate sketch history remains in its separate Onshape document; this script does not recreate that feature history.
+
+Use Python 3.11, install dependencies with python -m pip install -r mechanical/source/requirements.txt, then from the repo root run:
+python mechanical/source/build_keyd.py --parts-only
+
+To generate the full assembly, omit --parts-only. Outputs go into keyd-cad-generated (outside source folders). The existing full assembly STEP is mechanical/assembly/Keyd-Assembly-Compact.step. It contains the PCB geometry including modeled MCU and sockets, plate, enclosure, spacers; actual switches, keycaps, cable and installed stabilizers are not modeled.
+
+Verified 2026-12-23: parts-only rebuild succeeded, all four solids valid, matching existing CAD volumes and dimensions; upper vs plate and lower vs upper intersection volumes zero. No physical tests performed. Full assembly regeneration has not been retested in this run. This is Python CAD source, not a FreeCAD native file. It was adapted from the actual AI-assisted enclosure generator.
